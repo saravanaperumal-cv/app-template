@@ -24,7 +24,8 @@
     "vscode": {
       "extensions": [
         "golang.go",
-        "eamodio.gitlens"
+        "eamodio.gitlens",
+        "machanirobotics.google-api-linter"
       ]
     }
   },
